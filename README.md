@@ -4,6 +4,20 @@
 
 ---
 
+## App Screenshots
+
+| Home Marketplace | Product Details | Sign In / Register |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home_marketplace.jpg" alt="Home Marketplace" width="240" /> | <img src="docs/screenshots/product_detail.jpg" alt="Product Details" width="240" /> | <img src="docs/screenshots/sign_in.png" alt="Sign In" width="240" /> |
+| Browse all crafts with search, category chips, stock badges & favourites | Clear pricing, artisan info, availability, Add to Cart & Buy Now | One unified account for buying & selling with demo quick sign-in |
+
+| My Market (Seller Area) | AI Pricing Assistant (Suggestion) | AI Pricing Assistant (Cost Breakdown) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/my_market.jpg" alt="My Market" width="240" /> | <img src="docs/screenshots/pricing_assistant_summary.jpg" alt="AI Pricing Assistant Summary" width="240" /> | <img src="docs/screenshots/pricing_assistant_costs.png" alt="AI Pricing Assistant Costs" width="240" /> |
+| Manage listings, Draft/Live status, Delete, and Incoming Orders | Backend-synced suggested price, fair range, and craft context | Direct cost breakdown, margin explanation, and one-tap price apply |
+
+---
+
 ## Key Features
 
 ### Shared Home Marketplace (Buyer Experience)
@@ -64,6 +78,7 @@ Artesian/
 │       └── artisan/           # products_page.dart (My Market), add_product_page.dart, pricing_assistant_page.dart
 ├── test/
 │   └── widget_test.dart       # Flutter unit and widget tests
+├── docs/screenshots/          # App screenshots embedded in README
 └── project_breif.md           # Full product requirements & vision document
 ```
 
