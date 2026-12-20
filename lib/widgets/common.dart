@@ -45,16 +45,23 @@ class ProductImage extends StatelessWidget {
       fit: BoxFit.cover,
       loadingBuilder: (context, child, progress) {
         if (progress == null) return child;
-        return Stack(
-          alignment: Alignment.center,
-          children: [
-            _placeholder(),
-            const SizedBox(
-              width: 22,
-              height: 22,
-              child: CircularProgressIndicator(strokeWidth: 2),
-            ),
-          ],
+        return SizedBox(
+          width: width ?? double.infinity,
+          height: height,
+          child: Stack(
+            fit: StackFit.passthrough,
+            alignment: Alignment.center,
+            children: [
+              _placeholder(),
+              const Center(
+                child: SizedBox(
+                  width: 22,
+                  height: 22,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                ),
+              ),
+            ],
+          ),
         );
       },
       errorBuilder: (context, error, stackTrace) => _placeholder(),
@@ -236,11 +243,13 @@ class SectionCard extends StatelessWidget {
                   child: Icon(icon, size: 18, color: AppColors.terracotta),
                 ),
                 const SizedBox(width: 10),
-                Text(
-                  title,
-                  style: const TextStyle(
-                    fontWeight: FontWeight.w800,
-                    fontSize: 16,
+                Expanded(
+                  child: Text(
+                    title,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w800,
+                      fontSize: 16,
+                    ),
                   ),
                 ),
               ],
